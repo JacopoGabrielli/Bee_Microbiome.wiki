@@ -1,1 +1,7 @@
--
+### What is it? 
+QIIME2 is a bioinformatics platform for microbiome data processing and analysis, it can be used in Python and ran in Google Colab and works for MacOS and Linux. 
+
+QIIME2 was our platform of choice due to its ease of integration with data analysis packages in Rstudio, because its results do not vary based on the OS used and the pipeline takes about one-third of the processing time compared to other major ones such as Bioconductor and mother. 
+
+### Methods
+The pipeline we followed for data import, denoising and feature table construction for all 4 studies was the one outlined by Estaki _et al._ 2020 for 16s-rRNA amplicon sequencing data. The resulting data were merged into a single feature table. We adopted both DADA2 and Deblur as denoisers (depending on the study), and we normalised the data by alpha rarefaction at a maximum depth of 1300 reads to calculate alpha diversity. OTUs were clustered based on a 97% identity threshold and taxonomic classification was done using the “greengenes” reference database. The phylogenetic tree was constructed using “fasttree” a QIIME2 plugin that builds the trees de novo. We calculated the alpha diversity in terms of both Shannon Index and Faith PD, and the beta diversity using Jaccard distance and Bray Curtis dissimilarity. 
