@@ -1,1 +1,5 @@
--
+### What is it? 
+It is a file of R code that was created in Rstudio. This was used for the statistical analysis of QIIME2 generated data and to find the core and rare honey bee microbiome from the feature table. Rstudio was the platform of choice due to the high amount of open source libraries for microbiome 16s-rRNA data analysis. 
+
+### Methods
+The output from QIIME2 was loaded into Rstudio with the qiime2R library to visualise and do statistical analysis of the data. The Tukey Test was used to compare alpha diversities, and PERMANOVA to compare beta diversities. The criteria used to detect the core microbiome was a minimum relative abundance of 25% in each sample, and for the rare microbiome, we picked genera that appeared in a maximum of 1 sample per genus. The libraries used to handle the QIIME2 data, generate the phylogenies and produce the visualisations are listed here: qiime2R, BiocManager, microbiome, microbiomeutilities, phyloseq, tidyverse, patchwork, vegan, picante, RColorBrewer and reshape. For further details, the R code file is included in our GitHub repository. 
