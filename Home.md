@@ -6,4 +6,4 @@ All code files used to write our paper are available [here](https://github.com/J
 
 ## Table of Contents
 
-1. [Meta-Analysis Paper Database](https://github.com/JacopoGabrielli/Bee_Microbiome/blob/a40d5585267cb0056e0b0705a09e664815b02bc0/README.md)
+1. [Meta-Analysis Paper Database](https://github.com/JacopoGabrielli/Bee_Microbiome.wiki.git)
