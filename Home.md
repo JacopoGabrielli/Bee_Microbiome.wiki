@@ -7,4 +7,5 @@ All code files used to write our paper are available [here](https://github.com/J
 ## Table of Contents
 
 1. [Meta-Analysis Paper Database](https://github.com/JacopoGabrielli/Bee_Microbiome/wiki/Meta-Analysis-Paper-Database)
-2. 
+2. [QIIME2 Pipeline](https://github.com/JacopoGabrielli/Bee_Microbiome/wiki/QIIME2-Pipeline)
+3. [R Code for Visualisation and Rare and Core](https://github.com/JacopoGabrielli/Bee_Microbiome/wiki/R-Code-for-Visualisation-and-Rare-and-Core)
